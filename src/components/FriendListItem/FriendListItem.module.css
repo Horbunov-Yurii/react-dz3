@@ -1,0 +1,26 @@
+
+.item{
+    background-color: white;
+    width: 300px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 3px 3px 3px 3px ;
+    padding: 20px 0;
+    padding-left: 20px;
+}
+
+.status{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.online {
+  background-color: green;
+}
+
+.offline {
+  background-color: red;
+}

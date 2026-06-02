@@ -1,0 +1,27 @@
+.transactionHistory{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.thead{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: aquamarine;
+   height: 70px;
+}
+
+.tbody{
+    background-color: white;
+  
+}
+
+.column{
+     padding-top: 20px;
+     padding-bottom: 20px;
+     background-color: rgba(245, 222, 179, 0.433);
+     height: 50px;
+}
+
+.column:nth-child(even){
+ background-color: rgba(128, 128, 128, 0.454);
+}

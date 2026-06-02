@@ -1,0 +1,54 @@
+.statistics{
+    background-color: white;
+    width: 400px;
+    margin: 0 auto;
+    margin-bottom: 100px;
+}
+
+.title{
+    font-size: 20px;
+    color: gray;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+
+.statList{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   color: white;
+
+ 
+ 
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 0;
+}
+
+/* .item:nth-child(1) {
+  background-color: #4fc3f7;
+}
+
+.item:nth-child(2) {
+  background-color: #81c784;
+}
+
+.item:nth-child(3) {
+  background-color: #ffb74d;
+}
+
+.item:nth-child(4) {
+  background-color: #e57373;
+}
+
+.item:nth-child(5) {
+  background-color: #ba68c8;
+} */
